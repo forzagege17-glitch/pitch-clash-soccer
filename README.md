@@ -1,6 +1,8 @@
 # PITCH CLASH
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--soccer--game-7c3aed)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/forzagege17-glitch/pitch-clash-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/forzagege17-glitch/pitch-clash-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 An original 6v6 canvas soccer game built for the make.fun bounty
