@@ -236,6 +236,11 @@ export function steerTeam(match, teamIndex, controlled, diff, rng, dt) {
 
     const rank = byBallDist.indexOf(p);
     if (loose) {
+      // The intended receiver comes to meet his pass.
+      if (match.pendingPass && match.pendingPass.target === p) {
+        steerTo(p, ball.predict(0.18), true, 4);
+        continue;
+      }
       // Nearest man attacks the loose ball; the next offers cover; the rest hold shape.
       if (rank === 0) {
         const meet = ball.predict(0.25);

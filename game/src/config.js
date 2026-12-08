@@ -22,7 +22,7 @@ export const PITCH = {
 };
 
 export const BALL = {
-  radius: 7,
+  radius: 8,
   friction: 150, // rolling deceleration, units per second squared
   stopSpeed: 6,
   passSpeed: 400,
@@ -38,7 +38,7 @@ export const BALL = {
 };
 
 export const PLAYER = {
-  radius: 11,
+  radius: 13,
   walkSpeed: 152,
   sprintSpeed: 222,
   accel: 900,
